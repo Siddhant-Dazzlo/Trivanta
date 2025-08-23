@@ -1,7 +1,60 @@
 // Enhanced JavaScript for Trivanta Edge Website
 
+// Show loading screen
+function showLoadingScreen() {
+    const loadingScreen = document.createElement('div');
+    loadingScreen.id = 'loadingScreen';
+    loadingScreen.innerHTML = `
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Loading Trivanta Edge...</p>
+        </div>
+    `;
+    loadingScreen.style.cssText = `
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #00BCD4, #009688);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        color: white;
+        font-family: 'Poppins', sans-serif;
+    `;
+    document.body.appendChild(loadingScreen);
+}
+
+// Hide loading screen
+function hideLoadingScreen() {
+    const loadingScreen = document.getElementById('loadingScreen');
+    if (loadingScreen) {
+        loadingScreen.style.opacity = '0';
+        setTimeout(() => {
+            loadingScreen.remove();
+        }, 500);
+    }
+}
+
 // DOM Content Loaded
 document.addEventListener('DOMContentLoaded', function() {
+    showLoadingScreen();
+    
+    // Wait for video to load
+    const video = document.getElementById('backgroundVideo');
+    if (video) {
+        video.addEventListener('loadeddata', function() {
+            setTimeout(hideLoadingScreen, 1000);
+        });
+        
+        // Fallback if video takes too long
+        setTimeout(hideLoadingScreen, 3000);
+    } else {
+        hideLoadingScreen();
+    }
+    
     initializeWebsite();
 });
 
