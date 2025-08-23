@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features Showcase - Trivanta Edge | Interactive Website Features</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Navigation -->
+    <div class="floating-nav">
+        <div class="nav-toggle" id="navToggle">
+            <div class="toggle-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="nav-circle" id="navCircle">
+            <div class="nav-item" data-section="home">
+                <i class="fas fa-home"></i>
+                <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item" data-section="about">
+                <i class="fas fa-info-circle"></i>
+                <span class="nav-label">About</span>
+            </div>
+            <div class="nav-item" data-section="products">
+                <i class="fas fa-box"></i>
+                <span class="nav-label">Products</span>
+            </div>
+            <div class="nav-item" data-section="features">
+                <i class="fas fa-star"></i>
+                <span class="nav-label">Features</span>
+            </div>
+            <div class="nav-item" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span class="nav-label">Contact</span>
+            </div>
+            <div class="nav-item" data-section="showcase">
+                <i class="fas fa-images"></i>
+                <span class="nav-label">Showcase</span>
+            </div>
+        </div>
+    </div>
+    <!-- Logo Floating -->
+    <div class="floating-logo">
+        <div class="logo-container">
+            <img src="trivanta.png" alt="Trivanta Edge Logo" class="logo-image">
+            <div class="logo-text">
+                <h2 class="logo-title">Trivanta Edge</h2>
+                <span class="logo-tagline">Edge in Every Stack</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Interactive Features Showcase</h1>
+            <p>Experience the advanced functionality and professional features of our website</p>
+        </div>
+    </section>
+
+    <!-- Interactive Features Section -->
+    <section class="showcase-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Interactive Features Demo</h2>
+                <p>Click on the buttons below to experience our enhanced functionality</p>
+            </div>
+            
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Discount System</h3>
+                    <p>Experience our special discount popup with form validation and tracking</p>
+                    <button class="btn-primary">
+                        <i class="fas fa-percentage"></i> Show Discount Popup
+                    </button>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Quote System</h3>
+                    <p>Get instant quotes with our advanced form system and validation</p>
+                    <button onclick="showQuoteDemo()" class="btn-primary">
+                        <i class="fas fa-calculator"></i> Get Quote Demo
+                    </button>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Notification System</h3>
+                    <p>See our professional notification system in action</p>
+                    <div class="notification-buttons">
+                        <button onclick="showNotification('This is a success message!', 'success')" class="btn-success">
+                            Success
+                        </button>
+                        <button onclick="showNotification('This is an error message!', 'error')" class="btn-error">
+                            Error
+                        </button>
+                        <button onclick="showNotification('This is a warning message!', 'warning')" class="btn-warning">
+                            Warning
+                        </button>
+                    </div>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-form"></i>
+                    </div>
+                    <h3>Form Validation</h3>
+                    <p>Test our real-time form validation with error handling</p>
+                    <button onclick="showFormDemo()" class="btn-primary">
+                        <i class="fas fa-edit"></i> Form Demo
+                    </button>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Statistics Animation</h3>
+                    <p>Watch our animated statistics with progress bars</p>
+                    <div class="demo-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Cities</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Experience our fully responsive design across all devices</p>
+                    <div class="device-demo">
+                        <div class="device-icon">
+                            <i class="fas fa-desktop"></i>
+                            <span>Desktop</span>
+                        </div>
+                        <div class="device-icon">
+                            <i class="fas fa-tablet-alt"></i>
+                            <span>Tablet</span>
+                        </div>
+                        <div class="device-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animation Showcase -->
+    <section class="animation-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2>Animation & Effects</h2>
+                <p>Experience smooth animations and interactive effects</p>
+            </div>
+            
+            <div class="animation-grid">
+                <div class="animation-card" data-tooltip="Hover to see the effect">
+                    <div class="animation-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>Hover Effects</h4>
+                    <p>Move your mouse over this card</p>
+                </div>
+
+                <div class="animation-card" data-tooltip="Click to see ripple effect">
+                    <div class="animation-icon">
+                        <i class="fas fa-mouse-pointer"></i>
+                    </div>
+                    <h4>Click Effects</h4>
+                    <p>Click this card to see ripple</p>
+                </div>
+
+                <div class="animation-card" data-tooltip="Scroll to see fade in">
+                    <div class="animation-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h4>Scroll Animations</h4>
+                    <p>Scroll to see fade-in effects</p>
+                </div>
+
+                <div class="animation-card" data-tooltip="Loading animation demo">
+                    <div class="animation-icon">
+                        <i class="fas fa-spinner"></i>
+                    </div>
+                    <h4>Loading States</h4>
+                    <p>Professional loading animations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Form Demo -->
+    <section class="form-demo-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Advanced Form Features</h2>
+                <p>Experience our enhanced form validation and user experience</p>
+            </div>
+            
+            <div class="form-demo">
+                <form id="demoForm" class="demo-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="demoName">Full Name *</label>
+                            <input type="text" id="demoName" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="demoEmail">Email Address *</label>
+                            <input type="email" id="demoEmail" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="demoPhone">Phone Number *</label>
+                            <input type="tel" id="demoPhone" name="phone" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="demoService">Service Required *</label>
+                            <select id="demoService" name="service" required>
+                                <option value="">Select Service</option>
+                                <option value="2-level">2-Level Stacker</option>
+                                <option value="multi-level">Multi-Level Stacker</option>
+                                <option value="industrial">Industrial Stacker</option>
+                                <option value="custom">Custom Solution</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="demoMessage">Project Details *</label>
+                        <textarea id="demoMessage" name="message" placeholder="Describe your project requirements..." rows="4" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" value="yes">
+                            <span class="checkmark"></span>
+                            Subscribe to our newsletter
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Submit Demo Form
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Trivanta Edge</h3>
+                    <p>Premium car parking stacker manufacturers delivering innovative solutions across India.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 9373015503</p>
+                    <p><i class="fas fa-envelope"></i> sales@trivantaedge.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Kalyan, Maharashtra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Trivanta Edge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Additional showcase functionality
+        function showQuoteDemo() {
+            const content = `
+                <div class="quote-popup">
+                    <div class="quote-header">
+                        <i class="fas fa-calculator"></i>
+                        <h2>Demo Quote Request</h2>
+                    </div>
+                    <div class="quote-content">
+                        <div class="product-info">
+                            <h3>Demo Product</h3>
+                            <p>This is a demonstration of our quote system</p>
+                        </div>
+                        <form id="demoQuoteForm">
+                            <div class="form-row">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-row">
+                                <input type="tel" name="phone" placeholder="Your Phone" required>
+                                <select name="location" required>
+                                    <option value="">Select Location</option>
+                                    <option value="mumbai">Mumbai</option>
+                                    <option value="pune">Pune</option>
+                                    <option value="delhi">Delhi</option>
+                                </select>
+                            </div>
+                            <textarea name="requirements" placeholder="Additional Requirements" rows="3"></textarea>
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i> Get Demo Quote
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            `;
+            showPopup(content);
+            
+            const demoQuoteForm = document.getElementById('demoQuoteForm');
+            if (demoQuoteForm) {
+                demoQuoteForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    showNotification('Demo quote request submitted successfully!', 'success');
+                    closePopup();
+                });
+            }
+        }
+
+        function showFormDemo() {
+            const content = `
+                <div class="form-demo-popup">
+                    <div class="demo-header">
+                        <i class="fas fa-edit"></i>
+                        <h2>Form Validation Demo</h2>
+                    </div>
+                    <div class="demo-content">
+                        <p>This demonstrates our real-time form validation:</p>
+                        <ul>
+                            <li>Real-time field validation</li>
+                            <li>Error highlighting</li>
+                            <li>Success notifications</li>
+                            <li>Loading states</li>
+                        </ul>
+                        <form id="validationDemoForm">
+                            <input type="text" name="name" placeholder="Name (min 2 chars)" required>
+                            <input type="email" name="email" placeholder="Valid email required" required>
+                            <input type="tel" name="phone" placeholder="Phone (min 10 digits)" required>
+                            <button type="submit" class="btn-primary">Test Validation</button>
+                        </form>
+                    </div>
+                </div>
+            `;
+            showPopup(content);
+            
+            const validationForm = document.getElementById('validationDemoForm');
+            if (validationForm) {
+                validationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    showNotification('Form validation demo completed!', 'success');
+                    closePopup();
+                });
+            }
+        }
+
+        // Add click effects to animation cards
+        document.querySelectorAll('.animation-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                ripple.className = 'ripple';
+                this.appendChild(ripple);
+                
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Handle demo form submission
+        const demoForm = document.getElementById('demoForm');
+        if (demoForm) {
+            demoForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('Demo form submitted successfully! Check your email for confirmation.', 'success');
+                this.reset();
+            });
+        }
+    </script>
+</body>
+</html>
